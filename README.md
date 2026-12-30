@@ -8,9 +8,14 @@ I'm interested in the intersection of **software testing, systems engineering, a
 
 > 專注於軟體測試、系統驗證、自動化工具與開源貢獻，讓重複工作更有效率、問題修復更可靠。
 
+<!-- live-summary:start -->
 **21+ merged pull requests · 6 upstream projects**
+<!-- live-summary:end -->
 
 **[Explore my merged pull requests](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)** · **[View repositories](https://github.com/YruLoz?tab=repositories)**
+
+<!-- live-calendar:start -->
+<!-- live-calendar:end -->
 
 ---
 
@@ -22,6 +27,7 @@ I'm interested in the intersection of **software testing, systems engineering, a
 | ⚙️ **Automation** | Python and shell tools, serial workflows, test logging and repeatable checks. |
 | 🧩 **Open source** | Small, focused fixes, clearer documentation and stronger tests. |
 
+<!-- live-activity:start -->
 ## Selected open-source contributions
 
 I prefer contributions with an observable result: a reproducible issue, a focused change, and verification that matches the scope.
@@ -36,6 +42,7 @@ I prefer contributions with an observable result: a reproducible issue, a focuse
 | **[Tridactyl](https://github.com/tridactyl/tridactyl)** | [Visual-mode key binding precedence #5572](https://github.com/tridactyl/tridactyl/pull/5572) |
 
 Each link above opens an accepted upstream change. [See the full contribution history →](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)
+<!-- live-activity:end -->
 
 ## Technical toolbox
 
