@@ -48,9 +48,9 @@ I'm interested in the intersection of **software testing, systems engineering, a
 
 | Repository | Pull request | Status | Updated (UTC) |
 | :--- | :--- | :--- | :--- |
+| awslabs/aidlc-workflows | [#4165 fix(questions): record localized recommendations by option position](https://github.com/awslabs/aidlc-workflows/pull/4165) | 🟡 Open | 2026-12-30 |
 | NousResearch/hermes-agent | [#160678 fix(models): resolve legacy custom provider picker groups](https://github.com/NousResearch/hermes-agent/pull/160678) | 🟡 Open | 2026-12-30 |
 | awslabs/aidlc-workflows | [#4162 docs(delivery): clarify how Bolts group Units](https://github.com/awslabs/aidlc-workflows/pull/4162) | 🟢 Merged | 2026-12-30 |
-| awslabs/aidlc-workflows | [#4165 fix(questions): record localized recommendations by option position](https://github.com/awslabs/aidlc-workflows/pull/4165) | 🟡 Open | 2026-12-30 |
 | awslabs/aidlc-workflows | [#4163 fix(review): clarify finding format in localized reviews](https://github.com/awslabs/aidlc-workflows/pull/4163) | 🟢 Merged | 2026-12-29 |
 | pylint-dev/astroid | [#3607 Infer namespace package paths as \_NamespacePath instances](https://github.com/pylint-dev/astroid/pull/3607) | 🟡 Open | 2026-12-28 |
 | pylint-dev/pylint | [#12220 Report redundant parentheses around a single call argument](https://github.com/pylint-dev/pylint/pull/12220) | 🟡 Open | 2026-12-28 |
