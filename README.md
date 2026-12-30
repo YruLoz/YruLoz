@@ -8,6 +8,8 @@ I'm interested in the intersection of **software testing, systems engineering, a
 
 > 專注於軟體測試、系統驗證、自動化工具與開源貢獻，讓重複工作更有效率、問題修復更可靠。
 
+**21+ merged pull requests · 6 upstream projects**
+
 **[Explore my merged pull requests](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)** · **[View repositories](https://github.com/YruLoz?tab=repositories)**
 
 ---
@@ -33,9 +35,7 @@ I prefer contributions with an observable result: a reproducible issue, a focuse
 | **[PyGraphistry](https://github.com/graphistry/pygraphistry)** | [Mercator layout validation #2440](https://github.com/graphistry/pygraphistry/pull/2440), [Polars error handling #2441](https://github.com/graphistry/pygraphistry/pull/2441) |
 | **[Tridactyl](https://github.com/tridactyl/tridactyl)** | [Visual-mode key binding precedence #5572](https://github.com/tridactyl/tridactyl/pull/5572) |
 
-**21+ merged pull requests across 6 upstream projects** · [See the full contribution history →](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)
-
-These are contributions to existing projects, not projects I claim to own.
+Each link above opens an accepted upstream change. [See the full contribution history →](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)
 
 ## Technical toolbox
 
