@@ -55,4 +55,4 @@ I use AI-assisted development where project policies permit it, and keep test re
 <div align="center">
   <sub>Always learning, one practical improvement at a time.</sub>
 </div>
-\n
+
