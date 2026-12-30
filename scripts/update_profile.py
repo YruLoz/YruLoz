@@ -65,7 +65,7 @@ def calendar_rows(calendar):
             if not 0 <= weekday <= 6 or count < 0:
                 raise ValueError("Invalid contribution calendar")
             days.append((week, weekday, date, count))
-    if not days or len(days) > 366 or len(calendar["weeks"]) > 54:
+    if not days or len(days) > 378 or len(calendar["weeks"]) > 54:
         raise ValueError("Unexpected calendar length")
     if any((b[2] - a[2]).days != 1 for a, b in zip(days, days[1:])):
         raise ValueError("Nonconsecutive contribution dates")

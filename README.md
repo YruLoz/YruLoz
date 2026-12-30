@@ -9,12 +9,15 @@ I'm interested in the intersection of **software testing, systems engineering, a
 > 專注於軟體測試、系統驗證、自動化工具與開源貢獻，讓重複工作更有效率、問題修復更可靠。
 
 <!-- live-summary:start -->
-**21+ merged pull requests · 6 upstream projects**
+**21 merged public PRs · 42 public PRs in total**
 <!-- live-summary:end -->
 
 **[Explore my merged pull requests](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)** · **[View repositories](https://github.com/YruLoz?tab=repositories)**
 
 <!-- live-calendar:start -->
+## Contribution landscape
+
+![Isometric chart of GitHub-visible contributions, with contribution totals, best streak, peak day and daily average.](./assets/contribution-landscape.svg)
 <!-- live-calendar:end -->
 
 ---
@@ -28,20 +31,33 @@ I'm interested in the intersection of **software testing, systems engineering, a
 | 🧩 **Open source** | Small, focused fixes, clearer documentation and stronger tests. |
 
 <!-- live-activity:start -->
-## Selected open-source contributions
+## Open-source activity
 
-I prefer contributions with an observable result: a reproducible issue, a focused change, and verification that matches the scope.
+### Recently updated merged PRs
 
-| Project | Selected merged contributions |
-| :--- | :--- |
-| **[AWS AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows)** | [Localized review format #4163](https://github.com/awslabs/aidlc-workflows/pull/4163), [delivery terminology #4162](https://github.com/awslabs/aidlc-workflows/pull/4162) |
-| **[FOREST](https://github.com/mikamikasuki/forest)** | [Experiment validity #515](https://github.com/mikamikasuki/forest/pull/515), [owner share management #632](https://github.com/mikamikasuki/forest/pull/632) |
-| **[cibuildwheel](https://github.com/pypa/cibuildwheel)** | [Installed-wheel smoke test #3093](https://github.com/pypa/cibuildwheel/pull/3093), [Windows namespace package docs #3083](https://github.com/pypa/cibuildwheel/pull/3083) |
-| **[Puck](https://github.com/puckeditor/puck)** | [Nested slot identity #1937](https://github.com/puckeditor/puck/pull/1937), [selection action bars #1936](https://github.com/puckeditor/puck/pull/1936) |
-| **[PyGraphistry](https://github.com/graphistry/pygraphistry)** | [Mercator layout validation #2440](https://github.com/graphistry/pygraphistry/pull/2440), [Polars error handling #2441](https://github.com/graphistry/pygraphistry/pull/2441) |
-| **[Tridactyl](https://github.com/tridactyl/tridactyl)** | [Visual-mode key binding precedence #5572](https://github.com/tridactyl/tridactyl/pull/5572) |
+| Repository | Pull request | Status | Updated (UTC) |
+| :--- | :--- | :--- | :--- |
+| awslabs/aidlc-workflows | [#4162 docs(delivery): clarify how Bolts group Units](https://github.com/awslabs/aidlc-workflows/pull/4162) | 🟢 Merged | 2026-12-30 |
+| awslabs/aidlc-workflows | [#4163 fix(review): clarify finding format in localized reviews](https://github.com/awslabs/aidlc-workflows/pull/4163) | 🟢 Merged | 2026-12-29 |
+| mikamikasuki/forest | [#515 fix(experiments): reject evaluation after an incomplete retrain](https://github.com/mikamikasuki/forest/pull/515) | 🟢 Merged | 2026-12-28 |
+| mikamikasuki/forest | [#632 Let owners review and revoke project shares after reloading](https://github.com/mikamikasuki/forest/pull/632) | 🟢 Merged | 2026-12-25 |
+| puckeditor/puck | [#1937 fix(core): preserve nested slot identity when editing sibling fields](https://github.com/puckeditor/puck/pull/1937) | 🟢 Merged | 2026-12-23 |
+| pypa/cibuildwheel | [#3093 ci: smoke-test the installed wheel built from the sdist](https://github.com/pypa/cibuildwheel/pull/3093) | 🟢 Merged | 2026-12-16 |
 
-Each link above opens an accepted upstream change. [See the full contribution history →](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Amerged&type=pullrequests)
+### Latest public PR activity
+
+| Repository | Pull request | Status | Updated (UTC) |
+| :--- | :--- | :--- | :--- |
+| NousResearch/hermes-agent | [#160678 fix(models): resolve legacy custom provider picker groups](https://github.com/NousResearch/hermes-agent/pull/160678) | 🟡 Open | 2026-12-30 |
+| awslabs/aidlc-workflows | [#4162 docs(delivery): clarify how Bolts group Units](https://github.com/awslabs/aidlc-workflows/pull/4162) | 🟢 Merged | 2026-12-30 |
+| awslabs/aidlc-workflows | [#4165 fix(questions): record localized recommendations by option position](https://github.com/awslabs/aidlc-workflows/pull/4165) | 🟡 Open | 2026-12-30 |
+| awslabs/aidlc-workflows | [#4163 fix(review): clarify finding format in localized reviews](https://github.com/awslabs/aidlc-workflows/pull/4163) | 🟢 Merged | 2026-12-29 |
+| pylint-dev/astroid | [#3607 Infer namespace package paths as \_NamespacePath instances](https://github.com/pylint-dev/astroid/pull/3607) | 🟡 Open | 2026-12-28 |
+| pylint-dev/pylint | [#12220 Report redundant parentheses around a single call argument](https://github.com/pylint-dev/pylint/pull/12220) | 🟡 Open | 2026-12-28 |
+
+[See all public pull requests](https://github.com/search?q=author%3AYruLoz+is%3Apr+is%3Apublic&type=pullrequests)
+
+<sub>Automatically refreshed by GitHub Actions from public PR data; dates reflect PR updates, which can include maintainer activity.</sub>
 <!-- live-activity:end -->
 
 ## Technical toolbox
