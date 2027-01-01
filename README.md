@@ -48,10 +48,10 @@ I'm interested in the intersection of **software testing, systems engineering, a
 
 | Repository | Pull request | Status | Updated (UTC) |
 | :--- | :--- | :--- | :--- |
+| pypa/cibuildwheel | [#3116 docs: clarify the correct timing for installing uv on macOS](https://github.com/pypa/cibuildwheel/pull/3116) | 🟡 Open | 2027-01-01 |
 | pylint-dev/astroid | [#3607 Infer namespace package paths as \_NamespacePath instances](https://github.com/pylint-dev/astroid/pull/3607) | 🟡 Open | 2027-01-01 |
 | shbernal/rebobinate | [#34 Test Chrome and Firefox manifest parity](https://github.com/shbernal/rebobinate/pull/34) | 🟡 Open | 2027-01-01 |
 | statelyai/xstate | [#5986 fix(core): preserve parallel region completion outputs](https://github.com/statelyai/xstate/pull/5986) | 🟢 Merged | 2026-12-31 |
-| pypa/cibuildwheel | [#3116 docs: clarify the correct timing for installing uv on macOS](https://github.com/pypa/cibuildwheel/pull/3116) | 🟡 Open | 2026-12-31 |
 | awslabs/aidlc-workflows | [#4165 fix(questions): record localized recommendations by option position](https://github.com/awslabs/aidlc-workflows/pull/4165) | 🟢 Merged | 2026-12-31 |
 | NousResearch/hermes-agent | [#160678 fix(models): resolve legacy custom provider picker groups](https://github.com/NousResearch/hermes-agent/pull/160678) | 🟡 Open | 2026-12-30 |
 
